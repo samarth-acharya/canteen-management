@@ -1,0 +1,93 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* Heading */
+h1{
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Cards */
+.card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+    background: white;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+/* Food Images */
+.card img{
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn-primary{
+    background-color: #ff6b00;
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color: #e65c00;
+}
+
+/* View Cart Button */
+.btn-success{
+    background-color: #28a745;
+    border: none;
+}
+
+/* Navbar */
+.navbar{
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.4);
+}
+
+/* Table */
+.table{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Cart Total */
+#total{
+    color: white;
+    font-weight: bold;
+}
+/* Cart Total */
+#total{
+    color: white;
+    font-weight: bold;
+}
+
+/* ADD THIS BELOW */
+
+input, select{
+    border-radius: 10px !important;
+}
+
+.card{
+    backdrop-filter: blur(10px);
+}
